@@ -52,7 +52,7 @@ Whether you're a product manager trying to gauge customer satisfaction, a data a
 
 </div>
 
-> 📌 *Add more screenshots as you capture them — e.g. `assets/home.png`, `assets/results.png`, `assets/dashboard.png` — and reference them the same way.*
+<!-- Add more screenshots as you capture them, e.g. assets/home.png, assets/results.png, assets/dashboard.png, and reference them the same way as Project3.png above. -->
 
 ---
 
