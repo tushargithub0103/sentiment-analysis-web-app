@@ -9,13 +9,10 @@ An intelligent NLP-powered web application that classifies text as **Positive �
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 ![Stars](https://img.shields.io/github/stars/tushargithub0103/sentiment-analysis-web-app?style=social)
 ![Forks](https://img.shields.io/github/forks/tushargithub0103/sentiment-analysis-web-app?style=social)
 ![Last Commit](https://img.shields.io/github/last-commit/tushargithub0103/sentiment-analysis-web-app?color=blue)
-
-[🚀 Live Demo](#) · [📖 Documentation](#-usage) · [🐛 Report Bug](https://github.com/tushargithub0103/sentiment-analysis-web-app/issues) · [✨ Request Feature](https://github.com/tushargithub0103/sentiment-analysis-web-app/issues)
 
 </div>
 
@@ -158,7 +155,6 @@ sentiment-analysis-web-app/
 ├── app.py
 ├── requirements.txt
 ├── Project3.png
-├── LICENSE
 └── README.md
 ```
 
@@ -228,12 +224,6 @@ streamlit run app.py
 - [ ] 🌙 **Dark Mode** — theme toggle for the UI
 - [ ] ☁️ **API Deployment** — expose the model via a REST API (FastAPI/Flask)
 - [ ] 🐳 **Docker Support** — containerize the app for consistent, portable deployment
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
 ---
 
