@@ -9,11 +9,6 @@ An intelligent NLP-powered web application that classifies text as **Positive ðŸ
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-![Stars](https://img.shields.io/github/stars/tushargithub0103/sentiment-analysis-web-app?style=social)
-![Forks](https://img.shields.io/github/forks/tushargithub0103/sentiment-analysis-web-app?style=social)
-![Last Commit](https://img.shields.io/github/last-commit/tushargithub0103/sentiment-analysis-web-app?color=blue)
-
 </div>
 
 ---
